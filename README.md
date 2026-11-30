@@ -5,7 +5,7 @@
 **Turning complex process data into simulations, visualizations, and useful engineering tools.**
 
 [![STATUS](https://img.shields.io/badge/STATUS-EXPLORING_AI_%26_ENGINEERING-22C55E?style=for-the-badge&logo=activity&logoColor=white)](https://github.com/ahmadishamulayadyakmal)
-[![LOCATION](https://img.shields.io/badge/LOCATION-EAST_JAVA%2C_INDONESIA-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/East+Java,+Indonesia)
+[![LOCATION](https://img.shields.io/badge/LOCATION-BEIJING%2C_CHINA-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/Beijing,+China)
 [![OPEN TO](https://img.shields.io/badge/OPEN_TO-COLLABORATION-F59E0B?style=for-the-badge&logo=handshake&logoColor=white)](mailto:ishamulayadyakmal@gmail.com)
 
 </div>
@@ -15,10 +15,10 @@
 
 ```text
 PROFILE // AHMAD ISHAMUL
-ROLE      Metallurgical Engineer · M.Eng. Candidate
+ROLE      Metallurgical Engineer · M.Eng. Candidate, USTB
 FOCUS     CFD · Process Modeling · Data Analytics · AI
 BUILDING  Simulators · Scientific Websites · Engineering Tools
-BASE      East Java, Indonesia · Open to relocation
+BASE      Beijing, China · University of Science and Technology Beijing
 ```
 
 </details>
@@ -38,9 +38,17 @@ BASE      East Java, Indonesia · Open to relocation
 
 ## About Me
 
-Metallurgical engineer and M.Eng. candidate exploring the intersection of **metallurgy, computation, data, and artificial intelligence**.
+Metallurgical engineer and M.Eng. candidate at the University of Science and Technology Beijing (USTB), exploring the intersection of **metallurgy, computation, data, and artificial intelligence**.
 
 I develop computational tools, process visualizations, interactive simulators, and AI-assisted engineering projects with a practical, experimental mindset.
+
+## Current work
+
+- **[ML Metallurgy](https://github.com/ahmadishamulayadyakmal/ml-metallurgy)** — predicting steel yield strength from composition and heat treatment, with honest group-based validation.
+- **[Fatigue & Corrosion](https://github.com/ahmadishamulayadyakmal/fatigue-corrosion)** — predicting residual yield strength of corroded reinforcing steel bars.
+- **[Alloy Alchemist](https://github.com/ahmadishamulayadyakmal/alloy-alchemist)** — mix a steel composition and see predicted microstructure, hardness, and heat-treatment guidance.
+- **[SteelTutor](https://github.com/ahmadishamulayadyakmal/steel-tutor)** — a metallurgy tutor combining on-device and cloud AI explanations.
+- **In progress** — remaining useful life of turbofan engines and steel surface-defect detection, as case-first data science and machine learning studies.
 
 ## Engineering Toolkit
 
@@ -75,9 +83,9 @@ I develop computational tools, process visualizations, interactive simulators, a
 
 <div align="center">
 
-**East Java, Indonesia · Open to relocation**
+**Beijing, China · University of Science and Technology Beijing**
 
-[Portfolio](https://ahmadishamulayadyakmal.github.io) · [LinkedIn](https://linkedin.com/in/ahmadishamulayadyakmal) · [Email](mailto:ishamulayadyakmal@gmail.com)
+[Website](https://ahmadishamulayadyakmal.github.io) · [LinkedIn](https://linkedin.com/in/ahmadishamulayadyakmal) · [Email](mailto:ishamulayadyakmal@gmail.com)
 
 </div>
 
